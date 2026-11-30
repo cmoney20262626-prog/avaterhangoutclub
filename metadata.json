@@ -1,0 +1,6 @@
+{
+  "name": "PulseCity",
+  "description": "An interactive 3D multiplayer social city with day/night lighting, avatars, proximity voice chat, watch-together billboards, and a toggleable short-form video feed.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
